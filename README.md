@@ -1,3 +1,4 @@
+# Ingliq
 Language based on English
 
 Introduction: Ingliq is a toy language that . (the name being a portmanteau of Latin and Kana)
