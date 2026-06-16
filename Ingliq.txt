@@ -1,0 +1,180 @@
+Ingliq System
+
+Note: Ingliq (pronounced English in regular  English) is a toy form of pseudo-shorthand for English.
+
+# INGLIQ MANIFESTO
+
+An English Vaguely Shorthand - Phonetic Edition
+
+## CORE PHILOSOPHY & OBJECTIVE
+
+Ingliq is an alternative condensed and expanded alphabet for the English language that repurposes a few letters and modifies words presentation with a few additional optional glyphs.
+
+### The Golden Rule: Zero Silent Letters
+
+In native English typography, there are many silent letters and double letters, while Ingliq allows for using double letters, they - theoretically should not be necessary given the phonetic nature of Ingliq.  This is (optionally) done by using an Omlaut - two dots - accent mark (primarily on Consonants) to show the letter is to be used twice.
+
+
+## Almost all Latikana characters have Engliq equivalents - they are essentially a different "Face" of each other. note: long vowels may not be presented in the same way.
+
+---
+
+## 2. THE INGLIQ ALPHABET
+ - (27 GLYPHS)
+
+### A. Pure Vowels (5/10)
+
+Short A   ->  A / a (Short 'ah')
+Long A    ->  Ɐ  (Long 'ay')
+
+Short E   ->  e (Short 'eh')
+Long E    ->  E (Long 'ee')
+
+Short I   ->  I / i (Short 'ih')
+Long I    ->  Y / y (Long 'eye')
+
+Short O   ->  Ø / ø (Short 'oh')
+Long O    ->  O / o (Long 'ow')
+
+Short U   ->  U / u (Short 'uh')
+Long U    ->  Ꙕ / ꙕ (Long 'yu')
+
+### B. Standard Consonants (17)
+
+B           ->  B
+
+C / K       ->  K
+
+D           ->  D
+
+F / PH      ->  F
+
+G           ->  G
+
+H           ->  H
+
+J           ->  J
+
+L           ->  L
+
+M           ->  M
+
+N           ->  N
+
+P           ->  P
+
+R           ->  R
+
+S           ->  S
+
+T           ->  T
+
+V           ->  V
+
+W           ->  W
+
+Z           ->  Z
+
+### C. Supporting Characters - Digraphs & Blends (8)
+
+CH -> C (As in *Chair*)
+
+SH -> Q (As in *Ship*)
+
+ZH ->  (X)  (As in *Measure* / *Vision*)
+
+TH -> θ (As in *The* / *Think*) 
+
+PH -> F (Shared with native F)
+
+TS ->  (As in *Cats* / *Tsunami*)
+
+PS -> Ψ (As in *Psychology* / *Capsule*) 
+
+NG ->  (As in *Sing* / *Blink*)
+
+Ingliq Dropped letters - you may have noticed some of these missing
+
+X  -> already represented by K and S. potentially repurposed for ZH
+
+Y  -> repurposed as long-i
+
+C  ->  repurposed as CH
+
+Q  ->  repurposed as SH
+ (hence why the q in Ingliq has an SH sound)
+
+Extras and variants
+
+ - Prefixes and Suffixes
+Many of these may not apply to Anglonese.
+A few such as un- ([possibly メ in Anglonese) can be created in Ingliq being unified by stacking them vertically so that it looks like a rounded X  )
+
+Ing, and like un LY may also stack
+
+---
+
+## 3. STRUCTURAL GRAMMAR & LIGATURE MODIFIERS
+
+To retain an authentic Japanese typographic aesthetic while keeping English pacing intact, Latikana implements two traditional structural markers:
+
+1.  Vowel Extension: One option is to use the Additional characters above - of those presented, another is to use an accent mark in English known
+as a macron which is A horizontal dash that - in this case elongates vowel sound, eliminating the need to write the vowel glyph twice.
+
+2.  In Ingliq much the same, double letters seem unlikely to be necessary, however, there is provision to use an Omlaut (2-dot accent mark) to indicate
+double letters if required.
+
+---
+
+## 4. CONVERSION COMPARISONS & TRANSLATION BLOCKS
+
+
+### Example A: Advanced Digraph & Stacking Execution
+
+English: Craft
+
+Phonetic Structure: C - R - A - F - T
+
+Ingliq: Kraft
+
+### Example B: The Modified Sound Cluster
+
+English: Vision
+
+Phonetic Structure: V - I - ZH - O - N
+
+Ingliq: Vixon
+
+### Example C: Complete Metric Sentence Block
+
+English: "The fast blink"
+
+Phonetic Structure: TH-E / F-A-S-T / B-L-I-N-K
+
+Ingliq: θe Fast Blink
+
+
+Advanced Ingliq:
+Primarily includes alternate extra custom glyphs additional digraphs and some suffixes and prefixes...
+you may have noticed above that long A (which recently changed) and both E's are missing their alternate case glyphs,
+also ZH has a dedicated glyph... 
+Some have already been added to a (poor) attempt at a font (based on noto sans), yet more are still to come.
+
+Variants: -
+
+Hangulized (Hangliq) - Block-shaped sets of letters for syllabic representation - note: any otherwise stacked suffixes or prefixes should
+be collapsed before applying this design.
+
+Tategaki - a Vertical form of representing letters 
+
+Mandala - ring-shaped representation,generally artistic with a large word in the center, and 1 or 2 rings of text surrounding it in a circular shape
+much like text might look on a coin.
+
+Grammar Variants:
+English is generally written and spoken in SVO (Subject - Verb - Object).
+
+There may be a form of Ingliq that alters the grammar rules to the Latin and Japanese default word order SOV -
+However, you may need a conjoining word much like how the English word 'but' works in place of additional suffixes used in Latin.
+
+Other options are OSV (or even OVS) … but again it may help to create a new word, for example: vey - to help as a connector - in a similar way as above -
+and to avoid passive voice.
