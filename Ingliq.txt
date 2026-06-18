@@ -8,14 +8,18 @@ An English Vaguely Shorthand - Phonetic Edition
 
 ## CORE PHILOSOPHY & OBJECTIVE
 
-Ingliq is an alternative condensed and expanded alphabet for the English language that repurposes a few letters and modifies words presentation with a few additional optional glyphs.
+Ingliq is an alternative condensed and expanded alphabet for the English language that repurposes a few letters 
+and modifies words presentation with a few additional optional glyphs.
 
 ### The Golden Rule: Zero Silent Letters
 
-In native English typography, there are many silent letters and double letters, while Ingliq allows for using double letters, they - theoretically should not be necessary given the phonetic nature of Ingliq.  This is (optionally) done by using an Omlaut - two dots - accent mark (primarily on Consonants) to show the letter is to be used twice.
+In native English typography, there are many silent letters and double letters, while Ingliq allows for using double letters, 
+which - theoretically - should not be necessary given the phonetic nature of Ingliq.  This is (optionally) done by using an Omlaut 
+- an accent mark of two dots above the character - primarily on Consonants, to show the letter is to be used twice.
 
 
-## Almost all Latikana characters have Engliq equivalents - they are essentially a different "Face" of each other. note: long vowels may not be presented in the same way.
+## Almost all Latikana characters have Engliq equivalents - they are essentially a different "Face" of each other.
+note: long vowels may not be presented in the same way.
 
 ---
 
@@ -25,19 +29,19 @@ In native English typography, there are many silent letters and double letters, 
 ### A. Pure Vowels (5/10)
 
 Short A   ->  A / a (Short 'ah')
-Long A    ->  Ɐ  (Long 'ay')
+Long A    ->  Ɐ  (or A-) (Long 'ay')
 
 Short E   ->  e (Short 'eh')
-Long E    ->  E (Long 'ee')
+Long E    ->  E (or e-) (Long 'ee')
 
 Short I   ->  I / i (Short 'ih')
-Long I    ->  Y / y (Long 'eye')
+Long I    ->  Y / y (or i-) (Long 'eye')
 
 Short O   ->  Ø / ø (Short 'oh')
 Long O    ->  O / o (Long 'ow')
 
 Short U   ->  U / u (Short 'uh')
-Long U    ->  Ꙕ / ꙕ (Long 'yu')
+Long U    ->  Ꙕ / ꙕ (or U-) (Long 'yu')
 
 ### B. Standard Consonants (17)
 
@@ -81,13 +85,13 @@ CH -> C (As in *Chair*)
 
 SH -> Q (As in *Ship*)
 
-ZH ->  (X)  (As in *Measure* / *Vision*)
+ZH -> X (Provisionally - as in *Measure* / *Vision*)
 
 TH -> θ (As in *The* / *Think*) 
 
 PH -> F (Shared with native F)
 
-TS ->  (As in *Cats* / *Tsunami*)
+TS ->  (As in *Tsunami*)
 
 PS -> Ψ (As in *Psychology* / *Capsule*) 
 
@@ -95,7 +99,7 @@ NG ->  (As in *Sing* / *Blink*)
 
 Ingliq Dropped letters - you may have noticed some of these missing
 
-X  -> already represented by K and S. potentially repurposed for ZH
+X  -> already represented by K and S. Provisionally repurposed for ZH
 
 Y  -> repurposed as long-i
 
@@ -107,8 +111,7 @@ Q  ->  repurposed as SH
 Extras and variants
 
  - Prefixes and Suffixes
-Many of these may not apply to Anglonese.
-A few such as un- ([possibly メ in Anglonese) can be created in Ingliq being unified by stacking them vertically so that it looks like a rounded X  )
+A few such as un- can be created in Ingliq being unified by stacking them vertically so that it looks like a rounded X  )
 
 Ing, and like un LY may also stack
 
@@ -116,10 +119,9 @@ Ing, and like un LY may also stack
 
 ## 3. STRUCTURAL GRAMMAR & LIGATURE MODIFIERS
 
-To retain an authentic Japanese typographic aesthetic while keeping English pacing intact, Latikana implements two traditional structural markers:
-
-1.  Vowel Extension: One option is to use the Additional characters above - of those presented, another is to use an accent mark in English known
-as a macron which is A horizontal dash that - in this case elongates vowel sound, eliminating the need to write the vowel glyph twice.
+1.  Vowel Extension: One option is to use the Additional characters above - of those presented, another is to use either a - after a long vowel,
+or to place a horizontal dash (known in English as as a macron) as an accent mark above the vowel - either way represents elongating 
+the vowel sound, eliminating the need to write the vowel glyph twice.
 
 2.  In Ingliq much the same, double letters seem unlikely to be necessary, however, there is provision to use an Omlaut (2-dot accent mark) to indicate
 double letters if required.
@@ -167,8 +169,8 @@ be collapsed before applying this design.
 
 Tategaki - a Vertical form of representing letters 
 
-Mandala - ring-shaped representation,generally artistic with a large word in the center, and 1 or 2 rings of text surrounding it in a circular shape
-much like text might look on a coin.
+Mandala - ring-shaped representation,generally artistic with a large word in the center, and 1 or 2 rings of text surrounding it
+in a circular shape much like text might look on a coin.
 
 Grammar Variants:
 English is generally written and spoken in SVO (Subject - Verb - Object).
