@@ -113,7 +113,9 @@ Extras and variants
  - Prefixes and Suffixes
 A few such as un- can be created in Ingliq being unified by stacking them vertically so that it looks like a rounded X  )
 
-Ing, and like un LY may also stack
+like un LY may also stack
+
+Some custom glyphs for -ing, -able, -ness, -less have been designed, but not yet ready.
 
 ---
 
