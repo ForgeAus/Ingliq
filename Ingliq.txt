@@ -18,7 +18,8 @@ which - theoretically - should not be necessary given the phonetic nature of Ing
 - an accent mark of two dots above the character - primarily on Consonants, to show the letter is to be used twice.
 
 
-## Almost all Latikana characters have Engliq equivalents - they are essentially a different "Face" of each other.
+## It has a sibling form in something called Anglonese - where all Latikana characters have Ingliq equivalents - both forms are essentially
+a different "Face" of each other.
 note: long vowels may not be presented in the same way.
 
 ---
